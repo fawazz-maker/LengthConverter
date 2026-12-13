@@ -23,7 +23,6 @@ public class LengthConverter {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("=== Length Converter - KM & Miles Branch ===");
 
         System.out.println("=== Length Converter (KM & Miles Feature) ===");
         System.out.println("1. Meters to Feet");
