@@ -14,6 +14,7 @@ public class LengthConverter {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        System.out.println("=== Length Converter - Main Branch ===");
 
         System.out.println("=== Length Converter (v1.0) ===");
         System.out.println("1. Meters to Feet");
