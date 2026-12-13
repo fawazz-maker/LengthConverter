@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class LengthConverter {
 
     public static final double METERS_TO_FEET = 3.28084;
+    public static final double KM_TO_MILES = 0.621371;
 
     public static double metersToFeet(double meters) {
         return meters * METERS_TO_FEET;
@@ -12,13 +13,23 @@ public class LengthConverter {
         return feet / METERS_TO_FEET;
     }
 
+    public static double kmToMiles(double km) {
+        return km * KM_TO_MILES;
+    }
+
+    public static double milesToKm(double miles) {
+        return miles / KM_TO_MILES;
+    }
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("=== Length Converter (v1.0) ===");
+        System.out.println("=== Length Converter (KM & Miles Feature) ===");
         System.out.println("1. Meters to Feet");
         System.out.println("2. Feet to Meters");
-        System.out.print("Choose an option (1 or 2): ");
+        System.out.println("3. Kilometers to Miles");
+        System.out.println("4. Miles to Kilometers");
+        System.out.print("Choose an option (1-4): ");
 
         int choice = scanner.nextInt();
         System.out.print("Enter value: ");
@@ -28,6 +39,10 @@ public class LengthConverter {
             System.out.printf("%.4f m = %.4f ft%n", value, metersToFeet(value));
         } else if (choice == 2) {
             System.out.printf("%.4f ft = %.4f m%n", value, feetToMeters(value));
+        } else if (choice == 3) {
+            System.out.printf("%.4f km = %.4f mi%n", value, kmToMiles(value));
+        } else if (choice == 4) {
+            System.out.printf("%.4f mi = %.4f km%n", value, milesToKm(value));
         } else {
             System.out.println("Invalid option.");
         }
