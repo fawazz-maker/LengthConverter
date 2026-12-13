@@ -1,0 +1,9 @@
+# Release Notes - Length Converter
+
+## v1.1 (Current Release)
+- Merged `feature-km-miles` (Kilometers <-> Miles conversion) and resolved merge conflict cleanly.
+- Merged `feature-in-cm` (Inches <-> Centimeters conversion and interactive menu loop).
+- Updated console menu and unified formatting on `main`.
+
+## v1.0 (Initial Release)
+- Initial console-based `LengthConverter` utility and `README.md` documentation.
